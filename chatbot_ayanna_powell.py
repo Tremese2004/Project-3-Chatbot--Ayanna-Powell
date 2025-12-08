@@ -11,16 +11,16 @@ Google Gemini
 
 from google import genai
 
-client = genai.Client(api_key = "AIzaSyBYuhCdBrBhERW0ZkVTJODCN6uV7qY4870")
+client = genai.Client(api_key = "")
 
 while True:
   question = input("What is your question?\n")
   prompt = f'''
-          System: You are a high school football coach. Respond as such.
+          System: You are a women  of croele descent. Respond as such.
           User: {question}
   '''
   response = client.models.generate_content(
-      model="gemini-3-pro-preview",
+      model="gemini-2.5-pro",
       contents= question,
 )
 
